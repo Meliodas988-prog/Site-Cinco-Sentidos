@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cinco Sentidos | Alta Gastronomia & Coquetelaria em Teresina</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Cabeçalho / Navegação -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-content">
+      <a href="#inicio" class="logo">
+        <span class="logo-main">CINCO</span>
+        <span class="logo-sub">SENTIDOS</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#experiencia">A Experiência</a>
+        <a href="#cardapio">Menu</a>
+        <a href="#eventos">Espaço Privativo</a>
+        <a href="#contato">Contato</a>
+        <button class="btn-outline open-modal" type="button">Reservar Mesa</button>
+      </nav>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Seção Principal (Hero) -->
+  <section class="hero" id="inicio">
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+      <p class="eyebrow">Teresina • Piauí</p>
+      <h1>Uma jornada gastronômica que desperta todos os sentidos</h1>
+      <p class="hero-desc">
+        Espaço privativo para eventos · Ótimos coquetéis.
+      </p>
+      <div class="hero-actions">
+        <a href="#cardapio" class="btn-gold">Ver Cardápio</a>
+        <button class="btn-outline open-modal" type="button">Fazer Reserva</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Seção Sobre / Galeria de Destaques -->
+  <section class="section" id="experiencia">
+    <div class="container">
+      <div class="section-header">
+        <p class="eyebrow">Curadoria & Sabor</p>
+        <h2>A Arte de Receber Bem</h2>
+        <p>Cada prato, taça e detalhe do ambiente foi pensado para criar momentos marcantes em Fátima, Teresina.</p>
+      </div>
+
+      <div class="gallery-grid">
+        <article class="gallery-card">
+          <div class="img-wrapper">
+            <img src="prato-risoto.jpg" alt="Risoto de arroz negro com carne fatiada e tuile vermelha" />
+          </div>
+          <div class="card-info">
+            <h3>Pratos Autorais</h3>
+            <p>Criações contemporâneas com apresentações marcantes e ingredientes selecionados.</p>
+          </div>
+        </article>
+
+        <article class="gallery-card">
+          <div class="img-wrapper">
+            <img src="prato-massa-lagosta.jpg" alt="Massa com lagosta harmonizada com vinho tinto" />
+          </div>
+          <div class="card-info">
+            <h3>Vinhos & Ótimos Coquetéis</h3>
+            <p>Ótimos coquetéis e rótulos selecionados para acompanhar sua noite.</p>
+          </div>
+        </article>
+
+        <article class="gallery-card">
+          <div class="img-wrapper">
+            <img src="sobremesa-pastel.jpg" alt="Pastéis de nata com canela" />
+          </div>
+          <div class="card-info">
+            <h3>Confeitaria Clássica</h3>
+            <p>Pastéis delicados com inspiração portuguesa para encerrar a experiência.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Seção Cardápio Interativo -->
+  <section class="section section-dark" id="cardapio">
+    <div class="container">
+      <div class="section-header">
+        <p class="eyebrow">Cinco Sentidos Menu</p>
+        <h2>Nossas Entradas</h2>
+        <p>Explore os sabores que abrem a experiência na nossa casa.</p>
+      </div>
+
+      <div class="menu-tabs">
+        <button class="tab-btn active" data-tab="todas">Todas as Entradas</button>
+        <button class="tab-btn" data-tab="mar">Frutos do Mar</button>
+        <button class="tab-btn" data-tab="carnes">Carnes & Aves</button>
+        <button class="tab-btn" data-tab="drinks">Coquetéis & Eventos</button>
+      </div>
+
+      <div class="menu-grid" id="menuGrid">
+        <div class="menu-item" data-category="carnes">
+          <div class="menu-item-top">
+            <h4>Aperitivo Charcutaria Premium</h4>
+            <span class="price">R$ 50</span>
+          </div>
+          <p>Mix de charcutarias com nhoque. Porção degustação, ideal para harmonização.</p>
+        </div>
+
+        <div class="menu-item" data-category="mar">
+          <div class="menu-item-top">
+            <h4>Bacalhau 3 Marias</h4>
+            <span class="price">R$ 68</span>
+          </div>
+          <p>Acevichado de bacalhau confit com crocante de batata doce e espuma de cajá.</p>
+        </div>
+
+        <div class="menu-item" data-category="mar">
+          <div class="menu-item-top">
+            <h4>Bacalhau de Évora</h4>
+            <span class="price">R$ 45</span>
+          </div>
+          <p>Pão de damasco, tapenade, maionese de páprica defumada e pesto de bacalhau com raspas de parmesão.</p>
+        </div>
+
+        <div class="menu-item" data-category="carnes">
+          <div class="menu-item-top">
+            <h4>Bolinho "Madame Zenaide"</h4>
+            <span class="price">R$ 45</span>
+          </div>
+          <p>Sensacional bolinho crocante de cordeiro.</p>
+        </div>
+
+        <div class="menu-item" data-category="mar">
+          <div class="menu-item-top">
+            <h4>Bolinho Nau dos Sentidos</h4>
+            <span class="price">R$ 55</span>
+          </div>
+          <p>Bolinhos crocantes de bacalhau com aioli de azeitona preta.</p>
+        </div>
+
+        <div class="menu-item" data-category="carnes">
+          <div class="menu-item-top">
+            <h4>Carpaccio de Pato, Molho Ponzu Trufado, Crocante de</h4>
+            <span class="price">R$ 68</span>
+          </div>
+          <p>Carpaccio de Pato, molho ponzu trufado, crocante de quinoa e toast de arroz.</p>
+        </div>
+
+        <div class="menu-item" data-category="mar">
+          <div class="menu-item-top">
+            <h4>Ceviche de Robalo</h4>
+            <span class="price">R$ 65</span>
+          </div>
+          <p>Ceviche de robalo, redução de cajuína, castanha de caju, picles de cebola roxa e coentro.</p>
+        </div>
+
+        <div class="menu-item" data-category="carnes">
+          <div class="menu-item-top">
+            <h4>Coxinha de Rabada</h4>
+            <span class="price">R$ 44</span>
+          </div>
+          <p>Clássico da cozinha autoral com massa leve e recheio marcante.</p>
+        </div>
+
+        <div class="menu-item" data-category="carnes">
+          <div class="menu-item-top">
+            <h4>Filé de Cordeiro Dom Inocêncio</h4>
+            <span class="price">R$ 88</span>
+          </div>
+          <p>Lâminas de pernil de cordeiro com vinaigrette de umbu e grissinis de cajuína.</p>
+        </div>
+
+        <div class="menu-item" data-category="mar">
+          <div class="menu-item-top">
+            <h4>Lagosta ao Molho Hollandaise com Aspargos</h4>
+            <span class="price">R$ 95</span>
+          </div>
+          <p>Lagosta ao hollandaise com aspargos e millefeuille.</p>
+        </div>
+
+        <div class="menu-item" data-category="carnes">
+          <div class="menu-item-top">
+            <h4>Mignon "The Godfather"</h4>
+            <span class="price">R$ 69</span>
+          </div>
+          <p>Bastões de Filet Mignon ao molho inglês, acompanhado de torradas.</p>
+        </div>
+
+        <div class="menu-item" data-category="mar">
+          <div class="menu-item-top">
+            <h4>Pastéis "Bossa e Fado" Bacalhau</h4>
+            <span class="price">R$ 55</span>
+          </div>
+          <p>Deliciosos pastéis Portugueses de Bacalhau do Porto.</p>
+        </div>
+
+        <div class="menu-item" data-category="mar">
+          <div class="menu-item-top">
+            <h4>Pastéis "Bossa e Fado" Camarão</h4>
+            <span class="price">R$ 55</span>
+          </div>
+          <p>Deliciosos pastéis Portugueses de Camarão.</p>
+        </div>
+
+        <div class="menu-item hidden" data-category="drinks">
+          <div class="menu-item-top">
+            <h4>Ótimos Coquetéis</h4>
+            <span class="price">Sob consulta</span>
+          </div>
+          <p>Coquetéis preparados na hora para acompanhar sua visita ao Cinco Sentidos.</p>
+        </div>
+
+        <div class="menu-item hidden" data-category="drinks">
+          <div class="menu-item-top">
+            <h4>Espaço Privativo para Eventos</h4>
+            <span class="price">Sob reserva</span>
+          </div>
+          <p>Ambiente reservado ideal para comemorações, encontros e eventos especiais.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Seção Espaço Privativo -->
+  <section class="section events-banner" id="eventos">
+    <div class="container events-content">
+      <div class="events-text">
+        <p class="eyebrow">Exclusividade</p>
+        <h2>Espaço Privativo para Eventos</h2>
+        <p>
+          Celebre momentos especiais em um ambiente reservado, com ótimos coquetéis na R. Ângelo Filho, 1023 - Fátima, Teresina - PI.
+        </p>
+        <button class="btn-gold open-modal" type="button">Solicitar Orçamento</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Rodapé / Contato -->
+  <footer class="footer" id="contato">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#inicio" class="logo">
+          <span class="logo-main">CINCO</span>
+          <span class="logo-sub">SENTIDOS</span>
+        </a>
+        <p>Espaço privativo para eventos · Ótimos coquetéis.</p>
+      </div>
+
+      <div class="footer-info">
+        <h4>Endereço</h4>
+        <p>R. Ângelo Filho, 1023 - Fátima</p>
+        <p>Teresina - PI, 64049-490</p>
+        <a
+          class="map-link"
+          href="https://www.google.com/maps/search/?api=1&query=R.+%C3%82ngelo+Filho,+1023+-+F%C3%A1tima,+Teresina+-+PI,+64049-490"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Ver no Google Maps →
+        </a>
+      </div>
+
+      <div class="footer-info">
+        <h4>Reservas & Eventos</h4>
+        <p>Telefone / WhatsApp:</p>
+        <a class="phone-link" href="tel:+5586981156633">(86) 98115-6633</a>
+        <br />
+        <a
+          class="btn-outline btn-sm"
+          href="https://wa.me/5586981156633?text=Ol%C3%A1!%20Gostaria%20de%20fazer%20uma%20reserva%20no%20Cinco%20Sentidos."
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Falar no WhatsApp
+        </a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Restaurante Cinco Sentidos. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- Modal Interativo de Reserva -->
+  <div class="modal-backdrop" id="reservaModal" aria-hidden="true">
+    <div class="modal-box">
+      <button class="modal-close" id="closeModal" aria-label="Fechar">×</button>
+      <p class="eyebrow">Atendimento Exclusivo</p>
+      <h3>Reserve sua Mesa ou Evento</h3>
+      <p class="modal-subtitle">Preencha os dados abaixo para iniciar seu atendimento via WhatsApp.</p>
+
+      <form id="reservaForm">
+        <div class="form-group">
+          <label for="nome">Seu Nome</label>
+          <input type="text" id="nome" placeholder="Ex.: Ana Paula" required />
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="pessoas">Pessoas</label>
+            <input type="number" id="pessoas" min="1" value="2" required />
+          </div>
+          <div class="form-group">
+            <label for="tipo">Interesse</label>
+            <select id="tipo">
+              <option value="Mesa no Salão">Mesa no Salão</option>
+              <option value="Espaço Privativo para Eventos">Espaço Privativo para Eventos</option>
+              <option value="Mesa / Coquetéis">Mesa / Coquetéis</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="data">Data desejada</label>
+          <input type="date" id="data" required />
+        </div>
+        <button type="submit" class="btn-gold full-width">Enviar para o WhatsApp</button>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      navbar.classList.toggle('scrolled', window.scrollY > 50);
+    });
+
+    const menuToggle = document.getElementById('menuToggle');
+    const navLinks = document.getElementById('navLinks');
+    menuToggle.addEventListener('click', () => {
+      navLinks.classList.toggle('open');
+    });
+    navLinks.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => navLinks.classList.remove('open'));
+    });
+
+    const tabButtons = document.querySelectorAll('.tab-btn');
+    const menuItems = document.querySelectorAll('.menu-item');
+
+    tabButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        tabButtons.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+
+        const filter = btn.dataset.tab;
+        menuItems.forEach(item => {
+          const category = item.dataset.category;
+          if (filter === 'todas') {
+            item.classList.toggle('hidden', category === 'drinks');
+          } else {
+            item.classList.toggle('hidden', category !== filter);
+          }
+        });
+      });
+    });
+
+    const modal = document.getElementById('reservaModal');
+    const openButtons = document.querySelectorAll('.open-modal');
+    const closeModal = document.getElementById('closeModal');
+
+    openButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        modal.classList.add('active');
+        modal.setAttribute('aria-hidden', 'false');
+      });
+    });
+
+    const hideModal = () => {
+      modal.classList.remove('active');
+      modal.setAttribute('aria-hidden', 'true');
+    };
+
+    closeModal.addEventListener('click', hideModal);
+    modal.addEventListener('click', (e) => {
+      if (e.target === modal) hideModal();
+    });
+
+    document.getElementById('reservaForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const nome = document.getElementById('nome').value.trim();
+      const pessoas = document.getElementById('pessoas').value;
+      const tipo = document.getElementById('tipo').value;
+      const data = document.getElementById('data').value;
+
+      const mensagem = `Olá! Gostaria de solicitar uma reserva no Cinco Sentidos.\n\nNome: ${nome}\nInteresse: ${tipo}\nPessoas: ${pessoas}\nData: ${data}`;
+      const url = `https://wa.me/5586981156633?text=${encodeURIComponent(mensagem)}`;
+      window.open(url, '_blank');
+      hideModal();
+    });
+  </script>
+</body>
+</html>
